@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="14" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-09T22:17:39 IST" name="crossbrowser" finished-at="2026-07-09T22:26:19 IST" duration-ms="519828">
+    <groups>
+    </groups>
+    <test started-at="2026-07-09T22:17:39 IST" name="ChromeTest" finished-at="2026-07-09T22:19:10 IST" duration-ms="91443">
+      <class name="testScript.AdminTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.AdminTest@6c6cb480]" started-at="2026-07-09T22:18:27 IST" name="initializebrowser" finished-at="2026-07-09T22:18:36 IST" duration-ms="9498" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToClickAdminUsers()[pri:0, instance:testScript.AdminTest@6c6cb480]" started-at="2026-07-09T22:18:36 IST" name="verifyUserIsAbleToClickAdminUsers" finished-at="2026-07-09T22:18:43 IST" duration-ms="6563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToClickAdminUsers -->
+      </class> <!-- testScript.AdminTest -->
+      <class name="testScript.LoginTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1aafa419]" started-at="2026-07-09T22:17:39 IST" name="initializebrowser" finished-at="2026-07-09T22:17:45 IST" duration-ms="5537" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongCredentials()[pri:0, instance:testScript.LoginTest@1aafa419]" started-at="2026-07-09T22:17:45 IST" name="verifyUserIsAbleToLoginWithWrongCredentials" finished-at="2026-07-09T22:17:49 IST" duration-ms="4060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongCredentials -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1aafa419]" started-at="2026-07-09T22:17:49 IST" name="initializebrowser" finished-at="2026-07-09T22:17:53 IST" duration-ms="4352" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongPassword()[pri:0, instance:testScript.LoginTest@1aafa419]" started-at="2026-07-09T22:17:53 IST" name="verifyUserIsAbleToLoginWithWrongPassword" finished-at="2026-07-09T22:17:55 IST" duration-ms="1451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongPassword -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1aafa419]" started-at="2026-07-09T22:17:55 IST" name="initializebrowser" finished-at="2026-07-09T22:18:00 IST" duration-ms="5796" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongUsername()[pri:0, instance:testScript.LoginTest@1aafa419]" started-at="2026-07-09T22:18:00 IST" name="verifyUserIsAbleToLoginWithWrongUsername" finished-at="2026-07-09T22:18:02 IST" duration-ms="1794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongUsername -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1aafa419]" started-at="2026-07-09T22:18:02 IST" name="initializebrowser" finished-at="2026-07-09T22:18:09 IST" duration-ms="6492" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithvalidcredentials()[pri:0, instance:testScript.LoginTest@1aafa419]" started-at="2026-07-09T22:18:09 IST" name="verifyUserIsAbleToLoginWithvalidcredentials" finished-at="2026-07-09T22:18:12 IST" duration-ms="3563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithvalidcredentials -->
+      </class> <!-- testScript.LoginTest -->
+      <class name="testScript.ManageNewsTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageNewsTest@3c46e67a]" started-at="2026-07-09T22:18:43 IST" name="initializebrowser" finished-at="2026-07-09T22:18:50 IST" duration-ms="7177" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToClickNews()[pri:0, instance:testScript.ManageNewsTest@3c46e67a]" started-at="2026-07-09T22:18:50 IST" name="verifyUserIsAbleToClickNews" finished-at="2026-07-09T22:18:54 IST" duration-ms="4400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToClickNews -->
+      </class> <!-- testScript.ManageNewsTest -->
+      <class name="testScript.ManageCatogoryTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageCatogoryTest@c730b35]" started-at="2026-07-09T22:18:54 IST" name="initializebrowser" finished-at="2026-07-09T22:18:59 IST" duration-ms="4877" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbeleToClickAndUpload()[pri:0, instance:testScript.ManageCatogoryTest@c730b35]" started-at="2026-07-09T22:18:59 IST" name="verifyUserIsAbeleToClickAndUpload" finished-at="2026-07-09T22:19:10 IST" duration-ms="11313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbeleToClickAndUpload -->
+      </class> <!-- testScript.ManageCatogoryTest -->
+      <class name="testScript.LogOutTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LogOutTest@408d971b]" started-at="2026-07-09T22:18:12 IST" name="initializebrowser" finished-at="2026-07-09T22:18:19 IST" duration-ms="6375" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="VerifyUserCanLogoutSuccessfulluFromDashBoard()[pri:0, instance:testScript.LogOutTest@408d971b]" started-at="2026-07-09T22:18:19 IST" name="VerifyUserCanLogoutSuccessfulluFromDashBoard" finished-at="2026-07-09T22:18:27 IST" duration-ms="7945" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//a[@class='dropdown-item' and @href='https://groceryapp.uniqassosiates.com/admin/logout']"}
+  (Session info: chrome=150.0.7871.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aa5ba691093ecd76ed59e3959947517a, findElement {value=//a[@class='dropdown-item' and @href='https://groceryapp.uniqassosiates.com/admin/logout'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.101, chrome: {chromedriverVersion: 150.0.7871.115 (25f5b661e5b..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56957}, goog:processID: 34304, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56957/devtoo..., se:cdpVersion: 150.0.7871.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aa5ba691093ecd76ed59e3959947517a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@class='dropdown-item' and @href='https://groceryapp.uniqassosiates.com/admin/logout']"}
+  (Session info: chrome=150.0.7871.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aa5ba691093ecd76ed59e3959947517a, findElement {value=//a[@class='dropdown-item' and @href='https://groceryapp.uniqassosiates.com/admin/logout'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.101, chrome: {chromedriverVersion: 150.0.7871.115 (25f5b661e5b..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56957}, goog:processID: 34304, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56957/devtoo..., se:cdpVersion: 150.0.7871.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aa5ba691093ecd76ed59e3959947517a
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy12.click(Unknown Source)
+at pages.LogOutPage.clickOnLogoutButton(LogOutPage.java:33)
+at testScript.LogOutTest.VerifyUserCanLogoutSuccessfulluFromDashBoard(LogOutTest.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyUserCanLogoutSuccessfulluFromDashBoard -->
+      </class> <!-- testScript.LogOutTest -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-07-09T22:19:11 IST" name="firefoxTest" finished-at="2026-07-09T22:26:19 IST" duration-ms="428069">
+      <class name="testScript.AdminTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.AdminTest@61322f9d]" started-at="2026-07-09T22:25:33 IST" name="initializebrowser" finished-at="2026-07-09T22:25:43 IST" duration-ms="9547" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToClickAdminUsers()[pri:0, instance:testScript.AdminTest@61322f9d]" started-at="2026-07-09T22:25:43 IST" name="verifyUserIsAbleToClickAdminUsers" finished-at="2026-07-09T22:25:47 IST" duration-ms="4466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToClickAdminUsers -->
+      </class> <!-- testScript.AdminTest -->
+      <class name="testScript.LoginTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1ff4931d]" started-at="2026-07-09T22:19:11 IST" name="initializebrowser" finished-at="2026-07-09T22:24:32 IST" duration-ms="321332" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongCredentials()[pri:0, instance:testScript.LoginTest@1ff4931d]" started-at="2026-07-09T22:24:32 IST" name="verifyUserIsAbleToLoginWithWrongCredentials" finished-at="2026-07-09T22:24:33 IST" duration-ms="1191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongCredentials -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1ff4931d]" started-at="2026-07-09T22:24:33 IST" name="initializebrowser" finished-at="2026-07-09T22:24:43 IST" duration-ms="9190" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongPassword()[pri:0, instance:testScript.LoginTest@1ff4931d]" started-at="2026-07-09T22:24:43 IST" name="verifyUserIsAbleToLoginWithWrongPassword" finished-at="2026-07-09T22:24:44 IST" duration-ms="1184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongPassword -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1ff4931d]" started-at="2026-07-09T22:24:44 IST" name="initializebrowser" finished-at="2026-07-09T22:24:55 IST" duration-ms="11464" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongUsername()[pri:0, instance:testScript.LoginTest@1ff4931d]" started-at="2026-07-09T22:24:55 IST" name="verifyUserIsAbleToLoginWithWrongUsername" finished-at="2026-07-09T22:24:57 IST" duration-ms="1471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongUsername -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@1ff4931d]" started-at="2026-07-09T22:24:57 IST" name="initializebrowser" finished-at="2026-07-09T22:25:11 IST" duration-ms="14544" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithvalidcredentials()[pri:0, instance:testScript.LoginTest@1ff4931d]" started-at="2026-07-09T22:25:11 IST" name="verifyUserIsAbleToLoginWithvalidcredentials" finished-at="2026-07-09T22:25:13 IST" duration-ms="2061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithvalidcredentials -->
+      </class> <!-- testScript.LoginTest -->
+      <class name="testScript.ManageNewsTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageNewsTest@6ad82709]" started-at="2026-07-09T22:25:47 IST" name="initializebrowser" finished-at="2026-07-09T22:25:58 IST" duration-ms="10619" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToClickNews()[pri:0, instance:testScript.ManageNewsTest@6ad82709]" started-at="2026-07-09T22:25:58 IST" name="verifyUserIsAbleToClickNews" finished-at="2026-07-09T22:26:03 IST" duration-ms="4560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToClickNews -->
+      </class> <!-- testScript.ManageNewsTest -->
+      <class name="testScript.ManageCatogoryTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageCatogoryTest@510f3d34]" started-at="2026-07-09T22:26:03 IST" name="initializebrowser" finished-at="2026-07-09T22:26:13 IST" duration-ms="10610" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbeleToClickAndUpload()[pri:0, instance:testScript.ManageCatogoryTest@510f3d34]" started-at="2026-07-09T22:26:13 IST" name="verifyUserIsAbeleToClickAndUpload" finished-at="2026-07-09T22:26:19 IST" duration-ms="5383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbeleToClickAndUpload -->
+      </class> <!-- testScript.ManageCatogoryTest -->
+      <class name="testScript.LogOutTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LogOutTest@65e98b1c]" started-at="2026-07-09T22:25:13 IST" name="initializebrowser" finished-at="2026-07-09T22:25:25 IST" duration-ms="11666" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="VerifyUserCanLogoutSuccessfulluFromDashBoard()[pri:0, instance:testScript.LogOutTest@65e98b1c]" started-at="2026-07-09T22:25:25 IST" name="VerifyUserCanLogoutSuccessfulluFromDashBoard" finished-at="2026-07-09T22:25:33 IST" duration-ms="8326" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Unable to locate element: //a[@class='dropdown-item' and @href='https://groceryapp.uniqassosiates.com/admin/logout']
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [eb686514-da82-4f63-b276-f907fda41f6d, findElement {value=//a[@class='dropdown-item' and @href='https://groceryapp.uniqassosiates.com/admin/logout'], using=xpath}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 152.0.5, moz:accessibilityChecks: false, moz:buildID: 20260706120035, moz:geckodriverVersion: 0.37.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 24044, moz:profile: C:\Users\LENOVO\AppData\Loc..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: eb686514-da82-4f63-b276-f907fda41f6d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Unable to locate element: //a[@class='dropdown-item' and @href='https://groceryapp.uniqassosiates.com/admin/logout']
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [eb686514-da82-4f63-b276-f907fda41f6d, findElement {value=//a[@class='dropdown-item' and @href='https://groceryapp.uniqassosiates.com/admin/logout'], using=xpath}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 152.0.5, moz:accessibilityChecks: false, moz:buildID: 20260706120035, moz:geckodriverVersion: 0.37.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 24044, moz:profile: C:\Users\LENOVO\AppData\Loc..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: eb686514-da82-4f63-b276-f907fda41f6d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy12.click(Unknown Source)
+at pages.LogOutPage.clickOnLogoutButton(LogOutPage.java:33)
+at testScript.LogOutTest.VerifyUserCanLogoutSuccessfulluFromDashBoard(LogOutTest.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyUserCanLogoutSuccessfulluFromDashBoard -->
+      </class> <!-- testScript.LogOutTest -->
+    </test> <!-- firefoxTest -->
+  </suite> <!-- crossbrowser -->
+</testng-results>
