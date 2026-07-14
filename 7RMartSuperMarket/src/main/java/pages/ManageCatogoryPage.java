@@ -5,7 +5,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-import Utilities.FileUploadUtility;
+import utilities.FileUplaodUtility;
 import utilities.PageUtility;
 
 public class ManageCatogoryPage {
@@ -23,14 +23,14 @@ public class ManageCatogoryPage {
 		this.driver = driver;
 		PageFactory.initElements(driver, this);
 	}
-	PageUtility pageutility = new PageUtility();
+	PageUtility page = new PageUtility();
 	public void clickManageCatogory()
 	{
-	    pageutility.clickUsingJavaScript(driver, catogory);
+		page.clickUsingJavaScript(driver, catogory);
 	}
 	public void clickNew()
 	{
-		pageutility.clickUsingJavaScript(driver, cat_new);
+		page.clickUsingJavaScript(driver, cat_new);
 	}
 	public void enterCatogory(String typecat)
 	{
@@ -39,9 +39,9 @@ public class ManageCatogoryPage {
 	}
 	public void clickSelectBox()
 	{
-		pageutility.clickUsingJavaScript(driver, selectbox);
+		page.clickUsingJavaScript(driver, selectbox);
 	}
-	FileUploadUtility fileupload = new FileUploadUtility();
+	FileUplaodUtility fileupload = new FileUplaodUtility();
 
 	public void uploadFile()
 	{
@@ -49,7 +49,7 @@ public class ManageCatogoryPage {
 	}
 	public void clickSave()
 	{
-		pageutility.clickUsingJavaScript(driver, cat_save);
+		page.clickUsingJavaScript(driver, cat_save);
 	}
 	
 

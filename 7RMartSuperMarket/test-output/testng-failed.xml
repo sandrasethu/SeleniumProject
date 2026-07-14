@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [crossbrowser]">
-  <test thread-count="5" name="ChromeTest(failed)">
-    <parameter name="Browser" value="chrome"/>
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="Browser" value="chrome"/>
+  <listeners>
+    <listener class-name="generateReport.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
     <classes>
+      <class name="testScript.ManageLocationTest">
+        <methods>
+          <include name="userIsAbletoAddLocationDetails"/>
+        </methods>
+      </class> <!-- testScript.ManageLocationTest -->
       <class name="testScript.LogOutTest">
         <methods>
           <include name="VerifyUserCanLogoutSuccessfulluFromDashBoard"/>
@@ -11,16 +19,5 @@
         </methods>
       </class> <!-- testScript.LogOutTest -->
     </classes>
-  </test> <!-- ChromeTest(failed) -->
-  <test thread-count="5" name="firefoxTest(failed)">
-    <parameter name="Browser" value="firefox"/>
-    <classes>
-      <class name="testScript.LogOutTest">
-        <methods>
-          <include name="VerifyUserCanLogoutSuccessfulluFromDashBoard"/>
-          <include name="initializebrowser"/>
-        </methods>
-      </class> <!-- testScript.LogOutTest -->
-    </classes>
-  </test> <!-- firefoxTest(failed) -->
-</suite> <!-- Failed suite [crossbrowser] -->
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
