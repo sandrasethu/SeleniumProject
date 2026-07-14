@@ -2,6 +2,7 @@ package testScript;
 
 import java.io.IOException;
 
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import pages.LoginPage;
@@ -25,7 +26,8 @@ public class ManageNewsTest extends Base{
 		manage.clickAddNews();
 		manage.enterNews(newsinput);
 		manage.clickSave();
-		manage.isAlertDisplayed();
+		boolean alert = manage.isAlertDisplayed();
+		Assert.assertTrue(alert);
 		
 	}
 
