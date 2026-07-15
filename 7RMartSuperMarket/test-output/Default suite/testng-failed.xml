@@ -3,12 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testScript.ManageCatogoryTest">
+      <class name="testScript.ManageNewsTest">
         <methods>
+          <include name="verifyUserIsAbleToClickNews"/>
           <include name="initializebrowser"/>
-          <include name="verifyUserIsAbeleToClickAndUpload"/>
         </methods>
-      </class> <!-- testScript.ManageCatogoryTest -->
+      </class> <!-- testScript.ManageNewsTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

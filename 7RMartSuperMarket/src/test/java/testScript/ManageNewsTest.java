@@ -10,7 +10,7 @@ import pages.ManageNewsPage;
 import utilities.ExcelUtility;
 
 public class ManageNewsTest extends Base{
-	@Test
+	@Test(description = "managing news")
 	
 	public void verifyUserIsAbleToClickNews() throws IOException
 	{
