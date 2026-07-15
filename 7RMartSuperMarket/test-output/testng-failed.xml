@@ -7,17 +7,17 @@
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="testScript.ManageLocationTest">
-        <methods>
-          <include name="userIsAbletoAddLocationDetails"/>
-        </methods>
-      </class> <!-- testScript.ManageLocationTest -->
       <class name="testScript.LogOutTest">
         <methods>
           <include name="VerifyUserCanLogoutSuccessfulluFromDashBoard"/>
           <include name="initializebrowser"/>
         </methods>
       </class> <!-- testScript.LogOutTest -->
+      <class name="testScript.ManageLocationTest">
+        <methods>
+          <include name="userIsAbletoAddLocationDetails"/>
+        </methods>
+      </class> <!-- testScript.ManageLocationTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

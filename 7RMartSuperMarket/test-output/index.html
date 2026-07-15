@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-passed">Suite</span>
+              <span class="suite-name border-failed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,7 +92,26 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">1 method,   1 passed</span>
+                    <span class="method-stats">10 methods, 2 failed,   8 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.LogOutTest" class="method navigator-link" hash-for-method="VerifyUserCanLogoutSuccessfulluFromDashBoard">VerifyUserCanLogoutSuccessfulluFromDashBoard</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.ManageLocationTest" class="method navigator-link" hash-for-method="userIsAbletoAddLocationDetails">userIsAbletoAddLocationDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,7 +122,42 @@
                     <div class="method-list-content passed suite-Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.ManageCatogoryTest" class="method navigator-link" hash-for-method="verifyUserIsAbeleToClickAndUpload">verifyUserIsAbeleToClickAndUpload</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.AdminTest" class="method navigator-link" hash-for-method="verifyUserIsAbleToClickAdminUsers">verifyUserIsAbleToClickAdminUsers</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="testScript.ManageNewsTest" class="method navigator-link" hash-for-method="verifyUserIsAbleToClickNews">verifyUserIsAbleToClickNews</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.LoginTest" class="method navigator-link" hash-for-method="verifyUserIsAbleToLoginWithWrongCredentials">verifyUserIsAbleToLoginWithWrongCredentials</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.LoginTest" class="method navigator-link" hash-for-method="verifyUserIsAbleToLoginWithWrongPassword">verifyUserIsAbleToLoginWithWrongPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.LoginTest" class="method navigator-link" hash-for-method="verifyUserIsAbleToLoginWithWrongUsername">verifyUserIsAbleToLoginWithWrongUsername</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.LoginTest" class="method navigator-link" hash-for-method="verifyUserIsAbleToLoginWithvalidcredentials">verifyUserIsAbleToLoginWithvalidcredentials</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testScript.ManageDeliveryBoyTest" class="method navigator-link" hash-for-method="verifyUserIsAbletoClickAndSaveDeliveryBoyDetails">verifyUserIsAbletoClickAndSaveDeliveryBoyDetails</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Suite -->
@@ -118,6 +172,88 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">testScript.LogOutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyUserCanLogoutSuccessfulluFromDashBoard">
+                  </a> <!-- VerifyUserCanLogoutSuccessfulluFromDashBoard -->
+                  <span class="method-name">VerifyUserCanLogoutSuccessfulluFromDashBoard</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//a[@class=&apos;dropdown-item&apos; and @href=&apos;https://groceryapp.uniqassosiates.com/admin/logout&apos;]&quot;}
+  (Session info: chrome=150.0.7871.115)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9417118e9d524c9ce88e6d5cf0e5d707, findElement {using=xpath, value=//a[@class=&apos;dropdown-item&apos; and @href=&apos;https://groceryapp.uniqassosiates.com/admin/logout&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.115, chrome: {chromedriverVersion: 150.0.7871.115 (25f5b661e5b..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64737}, goog:processID: 20504, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64737/devtoo..., se:cdpVersion: 150.0.7871.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9417118e9d524c9ce88e6d5cf0e5d707
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy14.click(Unknown Source)
+	at pages.LogOutPage.clickOnLogoutButton(LogOutPage.java:33)
+	at testScript.LogOutTest.VerifyUserCanLogoutSuccessfulluFromDashBoard(LogOutTest.java:24)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">testScript.ManageLocationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="userIsAbletoAddLocationDetails">
+                  </a> <!-- userIsAbletoAddLocationDetails -->
+                  <span class="method-name">userIsAbletoAddLocationDetails</span>
+                  <div class="stack-trace">java.lang.NullPointerException: Cannot invoke &quot;org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)&quot; because &quot;this.searchContext&quot; is null
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy14.sendKeys(Unknown Source)
+	at pages.LoginPage.enterPassword(LoginPage.java:31)
+	at testScript.ManageLocationTest.userIsAbletoAddLocationDetails(ManageLocationTest.java:22)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testScript.AdminTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserIsAbleToClickAdminUsers">
+                  </a> <!-- verifyUserIsAbleToClickAdminUsers -->
+                  <span class="method-name">verifyUserIsAbleToClickAdminUsers</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -129,6 +265,72 @@
                   <a name="verifyUserIsAbleToClickNews">
                   </a> <!-- verifyUserIsAbleToClickNews -->
                   <span class="method-name">verifyUserIsAbleToClickNews</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testScript.ManageCatogoryTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserIsAbeleToClickAndUpload">
+                  </a> <!-- verifyUserIsAbeleToClickAndUpload -->
+                  <span class="method-name">verifyUserIsAbeleToClickAndUpload</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testScript.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserIsAbleToLoginWithWrongCredentials">
+                  </a> <!-- verifyUserIsAbleToLoginWithWrongCredentials -->
+                  <span class="method-name">verifyUserIsAbleToLoginWithWrongCredentials</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserIsAbleToLoginWithWrongPassword">
+                  </a> <!-- verifyUserIsAbleToLoginWithWrongPassword -->
+                  <span class="method-name">verifyUserIsAbleToLoginWithWrongPassword</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserIsAbleToLoginWithWrongUsername">
+                  </a> <!-- verifyUserIsAbleToLoginWithWrongUsername -->
+                  <span class="method-name">verifyUserIsAbleToLoginWithWrongUsername</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserIsAbleToLoginWithvalidcredentials">
+                  </a> <!-- verifyUserIsAbleToLoginWithvalidcredentials -->
+                  <span class="method-name">verifyUserIsAbleToLoginWithvalidcredentials</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testScript.ManageDeliveryBoyTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserIsAbletoClickAndSaveDeliveryBoyDetails">
+                  </a> <!-- verifyUserIsAbletoClickAndSaveDeliveryBoyDetails -->
+                  <span class="method-name">verifyUserIsAbletoClickAndSaveDeliveryBoyDetails</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -149,7 +351,13 @@
   &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
     &lt;classes&gt;
+      &lt;class name=&quot;testScript.LoginTest&quot;/&gt;
+      &lt;class name=&quot;testScript.LogOutTest&quot;/&gt;
+      &lt;class name=&quot;testScript.AdminTest&quot;/&gt;
       &lt;class name=&quot;testScript.ManageNewsTest&quot;/&gt;
+      &lt;class name=&quot;testScript.ManageCatogoryTest&quot;/&gt;
+      &lt;class name=&quot;testScript.ManageDeliveryBoyTest&quot;/&gt;
+      &lt;class name=&quot;testScript.ManageLocationTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
@@ -163,7 +371,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Test (1 class)</span>
+                <span class="test-name">Test (7 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -189,16 +397,52 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(1);
+data.addRows(10);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'verifyUserIsAbleToClickNews')
-data.setCell(0, 2, 'testScript.ManageNewsTest')
-data.setCell(0, 3, 4514);
+data.setCell(0, 1, 'VerifyUserCanLogoutSuccessfulluFromDashBoard')
+data.setCell(0, 2, 'testScript.LogOutTest')
+data.setCell(0, 3, 7057);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyUserIsAbletoClickAndSaveDeliveryBoyDetails')
+data.setCell(1, 2, 'testScript.ManageDeliveryBoyTest')
+data.setCell(1, 3, 6802);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyUserIsAbleToClickNews')
+data.setCell(2, 2, 'testScript.ManageNewsTest')
+data.setCell(2, 3, 5775);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyUserIsAbeleToClickAndUpload')
+data.setCell(3, 2, 'testScript.ManageCatogoryTest')
+data.setCell(3, 3, 3911);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyUserIsAbleToClickAdminUsers')
+data.setCell(4, 2, 'testScript.AdminTest')
+data.setCell(4, 3, 3821);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyUserIsAbleToLoginWithWrongCredentials')
+data.setCell(5, 2, 'testScript.LoginTest')
+data.setCell(5, 3, 2298);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyUserIsAbleToLoginWithWrongUsername')
+data.setCell(6, 2, 'testScript.LoginTest')
+data.setCell(6, 3, 815);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyUserIsAbleToLoginWithvalidcredentials')
+data.setCell(7, 2, 'testScript.LoginTest')
+data.setCell(7, 3, 767);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyUserIsAbleToLoginWithWrongPassword')
+data.setCell(8, 2, 'testScript.LoginTest')
+data.setCell(8, 3, 524);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'userIsAbletoAddLocationDetails')
+data.setCell(9, 2, 'testScript.ManageLocationTest')
+data.setCell(9, 3, 145);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 4 seconds</span>
+              <span class="suite-total-time">Total running time: 31 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -224,14 +468,104 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">testScript.ManageNewsTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">testScript.LoginTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">initializebrowser(chrome)</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
+                <span class="method-name">verifyUserIsAbleToLoginWithWrongCredentials</span>
+                <span class="method-start">6852 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">initializebrowser(chrome)</span>
+                <span class="method-start">9167 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserIsAbleToLoginWithWrongPassword</span>
+                <span class="method-start">12290 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">initializebrowser(chrome)</span>
+                <span class="method-start">12821 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserIsAbleToLoginWithWrongUsername</span>
+                <span class="method-start">15840 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">initializebrowser(chrome)</span>
+                <span class="method-start">16669 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserIsAbleToLoginWithvalidcredentials</span>
+                <span class="method-start">20422 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testScript.LogOutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">initializebrowser(chrome)</span>
+                <span class="method-start">21209 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">VerifyUserCanLogoutSuccessfulluFromDashBoard</span>
+                <span class="method-start">27187 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testScript.AdminTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">initializebrowser(chrome)</span>
+                <span class="method-start">34260 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserIsAbleToClickAdminUsers</span>
+                <span class="method-start">42147 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testScript.ManageNewsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">initializebrowser(chrome)</span>
+                <span class="method-start">45972 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
                 <span class="method-name">verifyUserIsAbleToClickNews</span>
-                <span class="method-start">4304 ms</span>
+                <span class="method-start">50560 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testScript.ManageCatogoryTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">initializebrowser(chrome)</span>
+                <span class="method-start">56355 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserIsAbeleToClickAndUpload</span>
+                <span class="method-start">60302 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testScript.ManageDeliveryBoyTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">initializebrowser(chrome)</span>
+                <span class="method-start">64222 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserIsAbletoClickAndSaveDeliveryBoyDetails</span>
+                <span class="method-start">70968 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testScript.ManageLocationTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">userIsAbletoAddLocationDetails</span>
+                <span class="method-start">77787 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
