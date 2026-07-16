@@ -12,7 +12,7 @@ import utilities.ExcelUtility;
 
 public class LoginTest extends Base{
 	HomePage homepage;
-	@Test
+	@Test(description ="Login Page")
 	
 	public void verifyUserIsAbleToLoginWithvalidcredentials() throws IOException
 	{

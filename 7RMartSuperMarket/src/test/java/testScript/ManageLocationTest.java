@@ -16,7 +16,7 @@ public class ManageLocationTest extends Base{
 	HomePage homepage;
 	ManageLocationPage location;
 	
-	@Test(retryAnalyzer = retry.Retry.class)
+	@Test(retryAnalyzer = retry.Retry.class,description = "Manage Location")
 	
 	public void userIsAbletoAddLocationDetails() throws IOException
 	{

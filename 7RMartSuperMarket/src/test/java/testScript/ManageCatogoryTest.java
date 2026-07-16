@@ -14,7 +14,7 @@ public class ManageCatogoryTest extends Base {
 	HomePage homepage;
 	ManageCatogoryPage catogory;
 
-	@Test
+	@Test(description = "Manage Catogory")
 
 	public void verifyUserIsAbeleToClickAndUpload() throws IOException {
 		String usernamevalue = ExcelUtility.getStringData(1, 0, "loginpage");

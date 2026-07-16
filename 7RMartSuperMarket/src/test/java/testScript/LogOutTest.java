@@ -10,7 +10,7 @@ import pages.LoginPage;
 public class LogOutTest extends Base {
 	HomePage homepage;
 	
-	@Test (retryAnalyzer = retry.Retry.class)
+	@Test (retryAnalyzer = retry.Retry.class,description = "Logout Page")
 	
 	public void VerifyUserCanLogoutSuccessfulluFromDashBoard()
 	{
