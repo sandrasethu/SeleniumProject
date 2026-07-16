@@ -2,40 +2,45 @@ package testScript;
 
 import java.io.IOException;
 
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import pages.HomePage;
 import pages.LoginPage;
 import pages.ManageDeliveryBoyPage;
 import utilities.ExcelUtility;
 
 public class ManageDeliveryBoyTest extends Base {
-	@Test
+	HomePage homepage;
+	ManageDeliveryBoyPage delivery;
+	@Test (retryAnalyzer = retry.Retry.class)
 	
 	public void verifyUserIsAbletoClickAndSaveDeliveryBoyDetails() throws IOException
 	{
 		String usernamevalue = ExcelUtility.getStringData(1, 0, "loginpage");
 		String passwordvalue = ExcelUtility.getStringData(1, 1, "loginpage");
 		LoginPage loginpage = new LoginPage(driver);
-		loginpage.enterPassword(passwordvalue);
-		loginpage.enterUsername(usernamevalue);
-		loginpage.signIn();	
-		ManageDeliveryBoyPage deliveryboy=new ManageDeliveryBoyPage(driver);
-		deliveryboy.clickManageDelivery();
-		deliveryboy.clickNew();
+		loginpage.enterPassword(passwordvalue).enterUsername(usernamevalue);
+		//loginpage.enterUsername(usernamevalue);
+		homepage=loginpage.signIn();	
+		//ManageDeliveryBoyPage deliveryboy=new ManageDeliveryBoyPage(driver);
 		String name = ExcelUtility.getStringData(1,0,"deliveryboy");
 	    String email = ExcelUtility.getStringData(1,1,"deliveryboy");
 	    double contact = ExcelUtility.getDoubleData(1, 2, "deliveryboy");
 	    String address = ExcelUtility.getStringData(1,3,"deliveryboy");
 	    String username = ExcelUtility.getStringData(1,4,"deliveryboy");
 	    String password = ExcelUtility.getStringData(1,5,"deliveryboy");
-	    deliveryboy.entername(name);
+	    delivery=homepage.clickManageDelivery();
+		delivery.clickNew().entername(name).enterEmail(email).enterContact(contact).enterAddress(address).enterUsername(username).enterPassword(password).clickSave();
+	    /*deliveryboy.entername(name);
 	    deliveryboy.enterEmail(email);
 	    deliveryboy.enterContact(String.valueOf((long)contact));
 	    deliveryboy.enterAddress(address);
 	    deliveryboy.enterUsername(username);
 	    deliveryboy.enterPassword(password);
-	    deliveryboy.clickSave();
-	    deliveryboy.isAlertdisplayed();
+	    deliveryboy.clickSave();*/
+	    boolean alert = delivery.isAlertdisplayed();
+		Assert.assertTrue(alert);
 	}
 
 }

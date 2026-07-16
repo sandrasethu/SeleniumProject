@@ -25,7 +25,7 @@ public class ExcelUtility {
 		return c.getStringCellValue();
 		
 	}
-	 public static String getCellData(int a, int b, String sheet) throws IOException
+	 /*public static String getCellData(int a, int b, String sheet) throws IOException
 	 {
 		 f = new FileInputStream(Constant.TESTDATA);
 		    w = new XSSFWorkbook(f);
@@ -36,7 +36,7 @@ public class ExcelUtility {
 
 		    return c.getStringCellValue();
 	
-	 }
+	 }*/
 	public static int getIntegerData(int a,int b,String sheet) throws IOException
 	{
 		f=new FileInputStream(Constant.TESTDATA);

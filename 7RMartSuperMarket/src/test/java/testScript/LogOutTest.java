@@ -1,29 +1,32 @@
 package testScript;
 
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
-import pages.LogOutPage;
+import pages.HomePage;
 import pages.LoginPage;
 
 
 public class LogOutTest extends Base {
+	HomePage homepage;
 	
-	@Test
+	@Test (retryAnalyzer = retry.Retry.class)
 	
 	public void VerifyUserCanLogoutSuccessfulluFromDashBoard()
 	{
 		String usernamevalue="admin";
 		String passwordvalue ="admin";
 		LoginPage loginpage = new LoginPage(driver);
-		loginpage.enterPassword(usernamevalue);
-		loginpage.enterUsername(passwordvalue);
-		loginpage.signIn();
-		LogOutPage logout = new LogOutPage(driver);
+		loginpage.enterUsername(usernamevalue).enterPassword(passwordvalue);
+		//loginpage.enterUsername(passwordvalue);
+		//loginpage.signIn();
+		homepage = loginpage.signIn();
+		HomePage logout = new HomePage(driver);
 		logout.clickOnAdminButton();
 		logout.clickOnLogoutButton();
-		logout.clickOnLogoutButton();
-		logout.isLoginPageDisplayed();
-		
+		//logout.clickOnLogoutButton();
+		boolean alert = logout.isLoginPageDisplayed();
+		Assert.assertTrue(alert);
 	}
 
 

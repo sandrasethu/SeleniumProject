@@ -21,20 +21,23 @@ public WebDriver driver;
 		
 	}
 
-	public void enterUsername(String usernamevalue)
+	public LoginPage enterUsername(String usernamevalue)
 	{
 		username.sendKeys(usernamevalue);
+		return this;
 	}
 	
-	public void enterPassword(String passwordvalue) {
+	public LoginPage enterPassword(String passwordvalue) {
 		
 		password.sendKeys(passwordvalue);
+		return this;
 		
 	}
 	
-	public void signIn()
+	public HomePage signIn()
 	{
 		button.click();
+		return new HomePage(driver);
 		
 	}
 

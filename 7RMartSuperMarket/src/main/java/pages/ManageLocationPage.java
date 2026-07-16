@@ -11,7 +11,7 @@ public class ManageLocationPage {
 	
 	public WebDriver driver;
 	
-	@FindBy (xpath="//a[normalize-space()='More info' and contains(@href,'list-location')]") WebElement managelocation;
+	//@FindBy (xpath="//a[normalize-space()='More info' and contains(@href,'list-location')]") WebElement manageLocationPageMoreInfo;
 	@FindBy(xpath="//a[contains(@class,'btn-danger') and normalize-space()='New']")WebElement newbutton;
 	@FindBy(xpath="//select[@name='country_id']")WebElement country;
 	@FindBy(xpath="//select[@name='state_id']")WebElement state;
@@ -26,33 +26,39 @@ public class ManageLocationPage {
 		PageFactory.initElements(driver, this);
 	}
 	PageUtility pageutility = new PageUtility();
-	public void clickManageLocation()
+	/*public void clickManageLocation()
 	{
-	    pageutility.clickUsingJavaScript(driver, managelocation);
-	}
-	public void clickNew()
+	    pageutility.clickUsingJavaScript(driver, manageLocationPageMoreInfo);
+	}*/
+	public ManageLocationPage clickNew()
 	{
 	    pageutility.clickUsingJavaScript(driver, newbutton);
+		return this;
 	}
-	public void inputCountry(String selectcountry)
+	public ManageLocationPage inputCountry(String selectcountry)
 	{
 		pageutility.dropDownVisibleText(country, selectcountry);
+		return this;
 	}
-	public void inputState(String selectstate)
+	public ManageLocationPage inputState(String selectstate)
 	{
 		pageutility.dropDownVisibleText(state, selectstate);
+		return this;
 	}
-	public void inputlocation(String place)
+	public ManageLocationPage inputlocation(String place)
 	{
 		location.sendKeys(place);
+		return this;
 	}
-	public void inputDeliveryCharge(String charge)
+	public ManageLocationPage inputDeliveryCharge(int charge)
 	{
-		del_charge.sendKeys(charge);
+		del_charge.sendKeys(String.valueOf(charge));
+		return this;
 	}
-	public void clickSaveButton()
+	public ManageLocationPage clickSaveButton()
 	{
 		pageutility.clickUsingJavaScript(driver, save);
+		return this;
 	}
 	public boolean isAlertDisplayed()
 	{

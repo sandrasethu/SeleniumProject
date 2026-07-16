@@ -11,7 +11,7 @@ public class ManageNewsPage {
 	
 	public WebDriver driver;
 	
-	@FindBy(xpath="//a[contains(@class,'small-box-footer') and contains(@href,'list-news')]")WebElement news;
+	//@FindBy(xpath="//a[contains(@class,'small-box-footer') and contains(@href,'list-news')]")WebElement manageNewsMoreInfo;
 	@FindBy(xpath="//a[contains(@class,'btn-danger') and contains(@href,'news/add')]")WebElement addnews;
 	@FindBy(xpath="//textarea[@id='news']")WebElement inputnews;
 	@FindBy(xpath="//button[@type='submit']")WebElement save;
@@ -23,22 +23,24 @@ public class ManageNewsPage {
 		PageFactory.initElements(driver, this);
 	}
 	PageUtility pageutility = new PageUtility();
-	
-	public void clickNews()
+	/*public void clickNews()
 	{
 	    pageutility.clickUsingJavaScript(driver, news);
-	}
-	public void clickAddNews()
+	}*/
+	public ManageNewsPage clickAddNews()
 	{
 		addnews.click();
+		return this;
 	}
-	public void enterNews(String news)
+	public ManageNewsPage enterNews(String news)
 	{
 		inputnews.sendKeys(news);
+		return this;
 	}
-	public void clickSave()
+	public ManageNewsPage clickSave()
 	{
 		save.click();
+		return this;
 	}
 	public boolean isAlertDisplayed()
     {

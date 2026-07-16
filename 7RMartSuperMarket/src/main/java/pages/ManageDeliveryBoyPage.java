@@ -11,7 +11,7 @@ public class ManageDeliveryBoyPage {
 	
 	public WebDriver driver;
 	
-	@FindBy(xpath = "//div[@class='small-box bg-info']//a[contains(@href,'list-deliveryboy')]") WebElement deliveryboy;
+	//@FindBy(xpath = "//div[@class='small-box bg-info']//a[contains(@href,'list-deliveryboy')]") WebElement manageDeliveryBoyMoreInfo;
 	@FindBy(xpath = "//a[@onclick='click_button(1)']") WebElement delivery_new;
 	@FindBy(xpath = "//input[@id='name']") WebElement inputname;
 	@FindBy(xpath = "//input[@id='email']")WebElement inputemail;
@@ -30,41 +30,49 @@ public class ManageDeliveryBoyPage {
 		PageFactory.initElements(driver, this);
 	}
 	
-	public void clickManageDelivery()
+	/*public void clickManageDelivery()
 	{
-		pageutility.clickUsingJavaScript(driver, deliveryboy);
-	}
-	public void clickNew()
+		pageutility.clickUsingJavaScript(driver, manageDeliveryBoyMoreInfo);
+	}*/
+	public ManageDeliveryBoyPage clickNew()
 	{
 		pageutility.clickUsingJavaScript(driver, delivery_new);
+		return this;
 	}
-	public void entername(String name)
+	public ManageDeliveryBoyPage  entername(String name)
 	{
 		inputname.sendKeys(name);
+		return this;
 	}
-	public void enterEmail(String email)
+	public ManageDeliveryBoyPage  enterEmail(String email)
 	{
 		inputemail.sendKeys(email);
+		return this;
 	}
-	public void enterContact(String contact)
+	public ManageDeliveryBoyPage  enterContact(Double contact)
 	{
-		inputcontact.sendKeys(contact);
+		inputcontact.sendKeys(String.valueOf(contact));
+		return this;
 	}
-	public void enterAddress(String add)
+	public ManageDeliveryBoyPage  enterAddress(String add)
 	{
 		inputaddress.sendKeys(add);
+		return this;
 	}
-	public void enterUsername(String user)
+	public ManageDeliveryBoyPage  enterUsername(String user)
 	{
 		username.sendKeys(user);
+		return this;
 	}
-	public void enterPassword(String pass)
+	public ManageDeliveryBoyPage  enterPassword(String pass)
 	{
 		password.sendKeys(pass);
+		return this;
 	}
-	public void clickSave()
+	public ManageDeliveryBoyPage  clickSave()
 	{
 		pageutility.clickUsingJavaScript(driver, save);
+		return this;
 	}
 	public boolean isAlertdisplayed()
 	{

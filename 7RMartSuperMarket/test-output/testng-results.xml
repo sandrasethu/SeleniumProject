@@ -1,105 +1,285 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-15T11:43:19 IST" name="Default suite" finished-at="2026-07-15T11:43:19 IST" duration-ms="169">
+  <suite started-at="2026-07-16T21:51:05 IST" name="Suite" finished-at="2026-07-16T21:52:15 IST" duration-ms="70068">
     <groups>
     </groups>
-    <test started-at="2026-07-15T11:43:19 IST" name="Default test" finished-at="2026-07-15T11:43:19 IST" duration-ms="169">
-      <class name="testScript.ManageNewsTest">
-        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageNewsTest@305ffe9e]" started-at="2026-07-15T11:43:19 IST" name="initializebrowser" finished-at="1970-01-01T05:30:00 IST" duration-ms="-1784095999399" status="FAIL">
-          <exception class="org.testng.TestNGException">
-            <message>
-              <![CDATA[
-Parameter 'Browser' is required by BeforeMethod on method initializebrowser but has not been marked @Optional or defined
-in C:\Users\LENOVO\AppData\Local\Temp\testng-eclipse--1789878173\testng-customsuite.xml]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.testng.TestNGException: 
-Parameter 'Browser' is required by BeforeMethod on method initializebrowser but has not been marked @Optional or defined
-in C:\Users\LENOVO\AppData\Local\Temp\testng-eclipse--1789878173\testng-customsuite.xml
-at org.testng.internal.Parameters.createParams(Parameters.java:264)
-at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:352)
-at org.testng.internal.Parameters.createParameters(Parameters.java:690)
-at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:163)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:313)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.testng.TestNGException -->
+    <test started-at="2026-07-16T21:51:05 IST" name="Test" finished-at="2026-07-16T21:52:15 IST" duration-ms="70068">
+      <class name="testScript.AdminTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.AdminTest@38af9828]" started-at="2026-07-16T21:51:26 IST" name="initializebrowser" finished-at="2026-07-16T21:51:29 IST" duration-ms="3243" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializebrowser -->
-        <test-method signature="verifyUserIsAbleToClickNews()[pri:0, instance:testScript.ManageNewsTest@305ffe9e]" started-at="2026-07-15T11:43:19 IST" name="verifyUserIsAbleToClickNews" finished-at="2026-07-15T11:43:19 IST" duration-ms="0" status="SKIP">
-          <exception class="org.testng.TestNGException">
-            <message>
-              <![CDATA[
-Parameter 'Browser' is required by BeforeMethod on method initializebrowser but has not been marked @Optional or defined
-in C:\Users\LENOVO\AppData\Local\Temp\testng-eclipse--1789878173\testng-customsuite.xml]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.testng.TestNGException: 
-Parameter 'Browser' is required by BeforeMethod on method initializebrowser but has not been marked @Optional or defined
-in C:\Users\LENOVO\AppData\Local\Temp\testng-eclipse--1789878173\testng-customsuite.xml
-at org.testng.internal.Parameters.createParams(Parameters.java:264)
-at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:352)
-at org.testng.internal.Parameters.createParameters(Parameters.java:690)
-at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:163)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:313)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.testng.TestNGException -->
+        <test-method signature="verifyUserIsAbleToClickAdminUsers()[pri:0, instance:testScript.AdminTest@38af9828]" started-at="2026-07-16T21:51:29 IST" name="verifyUserIsAbleToClickAdminUsers" finished-at="2026-07-16T21:51:32 IST" duration-ms="3721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToClickAdminUsers -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.AdminTest@38af9828]" started-at="2026-07-16T21:51:33 IST" name="browserQuit" finished-at="2026-07-16T21:51:33 IST" duration-ms="579" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToClickAdminUsers status=SUCCESS method=AdminTest.verifyUserIsAbleToClickAdminUsers()[pri:0, instance:testScript.AdminTest@38af9828] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.AdminTest -->
+      <class name="testScript.LoginTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:05 IST" name="initializebrowser" finished-at="2026-07-16T21:51:09 IST" duration-ms="4205" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongCredentials()[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:09 IST" name="verifyUserIsAbleToLoginWithWrongCredentials" finished-at="2026-07-16T21:51:12 IST" duration-ms="2391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongCredentials -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:12 IST" name="browserQuit" finished-at="2026-07-16T21:51:12 IST" duration-ms="770" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToLoginWithWrongCredentials status=SUCCESS method=LoginTest.verifyUserIsAbleToLoginWithWrongCredentials()[pri:0, instance:testScript.LoginTest@3e78b6a5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:12 IST" name="initializebrowser" finished-at="2026-07-16T21:51:16 IST" duration-ms="3604" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongPassword()[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:16 IST" name="verifyUserIsAbleToLoginWithWrongPassword" finished-at="2026-07-16T21:51:17 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongPassword -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:17 IST" name="browserQuit" finished-at="2026-07-16T21:51:17 IST" duration-ms="394" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToLoginWithWrongPassword status=SUCCESS method=LoginTest.verifyUserIsAbleToLoginWithWrongPassword()[pri:0, instance:testScript.LoginTest@3e78b6a5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:17 IST" name="initializebrowser" finished-at="2026-07-16T21:51:20 IST" duration-ms="3162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithWrongUsername()[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:20 IST" name="verifyUserIsAbleToLoginWithWrongUsername" finished-at="2026-07-16T21:51:21 IST" duration-ms="581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithWrongUsername -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:21 IST" name="browserQuit" finished-at="2026-07-16T21:51:21 IST" duration-ms="499" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToLoginWithWrongUsername status=SUCCESS method=LoginTest.verifyUserIsAbleToLoginWithWrongUsername()[pri:0, instance:testScript.LoginTest@3e78b6a5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:21 IST" name="initializebrowser" finished-at="2026-07-16T21:51:24 IST" duration-ms="3066" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToLoginWithvalidcredentials()[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:24 IST" name="verifyUserIsAbleToLoginWithvalidcredentials" finished-at="2026-07-16T21:51:25 IST" duration-ms="725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLoginWithvalidcredentials -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LoginTest@3e78b6a5]" started-at="2026-07-16T21:51:25 IST" name="browserQuit" finished-at="2026-07-16T21:51:26 IST" duration-ms="464" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToLoginWithvalidcredentials status=SUCCESS method=LoginTest.verifyUserIsAbleToLoginWithvalidcredentials()[pri:0, instance:testScript.LoginTest@3e78b6a5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.LoginTest -->
+      <class name="testScript.ManageLocationTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageLocationTest@17d919b6]" started-at="2026-07-16T21:51:52 IST" name="initializebrowser" finished-at="2026-07-16T21:51:56 IST" duration-ms="3583" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="userIsAbletoAddLocationDetails()[pri:0, instance:testScript.ManageLocationTest@17d919b6]" started-at="2026-07-16T21:51:56 IST" name="userIsAbletoAddLocationDetails" finished-at="2026-07-16T21:52:00 IST" duration-ms="3975" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userIsAbletoAddLocationDetails -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.ManageLocationTest@17d919b6]" started-at="2026-07-16T21:52:00 IST" name="browserQuit" finished-at="2026-07-16T21:52:00 IST" duration-ms="608" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=userIsAbletoAddLocationDetails status=SUCCESS method=ManageLocationTest.userIsAbletoAddLocationDetails()[pri:0, instance:testScript.ManageLocationTest@17d919b6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.ManageLocationTest -->
+      <class name="testScript.ManageDeliveryBoyTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageDeliveryBoyTest@62656be4]" started-at="2026-07-16T21:51:44 IST" name="initializebrowser" finished-at="2026-07-16T21:51:47 IST" duration-ms="3240" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbletoClickAndSaveDeliveryBoyDetails()[pri:0, instance:testScript.ManageDeliveryBoyTest@62656be4]" started-at="2026-07-16T21:51:47 IST" name="verifyUserIsAbletoClickAndSaveDeliveryBoyDetails" finished-at="2026-07-16T21:51:51 IST" duration-ms="4012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbletoClickAndSaveDeliveryBoyDetails -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.ManageDeliveryBoyTest@62656be4]" started-at="2026-07-16T21:51:52 IST" name="browserQuit" finished-at="2026-07-16T21:51:52 IST" duration-ms="644" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbletoClickAndSaveDeliveryBoyDetails status=SUCCESS method=ManageDeliveryBoyTest.verifyUserIsAbletoClickAndSaveDeliveryBoyDetails()[pri:0, instance:testScript.ManageDeliveryBoyTest@62656be4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.ManageDeliveryBoyTest -->
+      <class name="testScript.ManageNewsTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageNewsTest@34129c78]" started-at="2026-07-16T21:52:07 IST" name="initializebrowser" finished-at="2026-07-16T21:52:11 IST" duration-ms="3747" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbleToClickNews()[pri:0, instance:testScript.ManageNewsTest@34129c78]" started-at="2026-07-16T21:52:11 IST" name="verifyUserIsAbleToClickNews" description="managing news" finished-at="2026-07-16T21:52:14 IST" duration-ms="3255" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUserIsAbleToClickNews -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.ManageNewsTest@34129c78]" started-at="2026-07-16T21:52:14 IST" name="browserQuit" finished-at="2026-07-16T21:52:15 IST" duration-ms="578" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToClickNews status=SUCCESS method=ManageNewsTest.verifyUserIsAbleToClickNews()[pri:0, instance:testScript.ManageNewsTest@34129c78] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
       </class> <!-- testScript.ManageNewsTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      <class name="testScript.ManageCatogoryTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.ManageCatogoryTest@376a0d86]" started-at="2026-07-16T21:51:33 IST" name="initializebrowser" finished-at="2026-07-16T21:51:36 IST" duration-ms="3414" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="verifyUserIsAbeleToClickAndUpload()[pri:0, instance:testScript.ManageCatogoryTest@376a0d86]" started-at="2026-07-16T21:51:36 IST" name="verifyUserIsAbeleToClickAndUpload" finished-at="2026-07-16T21:51:43 IST" duration-ms="6997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbeleToClickAndUpload -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.ManageCatogoryTest@376a0d86]" started-at="2026-07-16T21:51:44 IST" name="browserQuit" finished-at="2026-07-16T21:51:44 IST" duration-ms="741" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbeleToClickAndUpload status=SUCCESS method=ManageCatogoryTest.verifyUserIsAbeleToClickAndUpload()[pri:0, instance:testScript.ManageCatogoryTest@376a0d86] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.ManageCatogoryTest -->
+      <class name="testScript.LogOutTest">
+        <test-method is-config="true" signature="initializebrowser(java.lang.String)[pri:0, instance:testScript.LogOutTest@53f3bdbd]" started-at="2026-07-16T21:52:00 IST" name="initializebrowser" finished-at="2026-07-16T21:52:04 IST" duration-ms="4104" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializebrowser -->
+        <test-method signature="VerifyUserCanLogoutSuccessfulluFromDashBoard()[pri:0, instance:testScript.LogOutTest@53f3bdbd]" started-at="2026-07-16T21:52:04 IST" name="VerifyUserCanLogoutSuccessfulluFromDashBoard" finished-at="2026-07-16T21:52:07 IST" duration-ms="2452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyUserCanLogoutSuccessfulluFromDashBoard -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testScript.LogOutTest@53f3bdbd]" started-at="2026-07-16T21:52:07 IST" name="browserQuit" finished-at="2026-07-16T21:52:07 IST" duration-ms="529" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=VerifyUserCanLogoutSuccessfulluFromDashBoard status=SUCCESS method=LogOutTest.VerifyUserCanLogoutSuccessfulluFromDashBoard()[pri:0, instance:testScript.LogOutTest@53f3bdbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testScript.LogOutTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>
