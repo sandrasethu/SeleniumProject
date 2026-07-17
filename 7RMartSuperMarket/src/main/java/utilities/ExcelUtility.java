@@ -25,18 +25,6 @@ public class ExcelUtility {
 		return c.getStringCellValue();
 		
 	}
-	 /*public static String getCellData(int a, int b, String sheet) throws IOException
-	 {
-		 f = new FileInputStream(Constant.TESTDATA);
-		    w = new XSSFWorkbook(f);
-		    s = w.getSheet(sheet);
-
-		    XSSFRow r = s.getRow(a);
-		    XSSFCell c = r.getCell(b);
-
-		    return c.getStringCellValue();
-	
-	 }*/
 	public static int getIntegerData(int a,int b,String sheet) throws IOException
 	{
 		f=new FileInputStream(Constant.TESTDATA);

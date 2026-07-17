@@ -13,7 +13,7 @@ import utilities.ExcelUtility;
 public class ManageDeliveryBoyTest extends Base {
 	HomePage homepage;
 	ManageDeliveryBoyPage delivery;
-	@Test (retryAnalyzer = retry.Retry.class)
+	@Test (retryAnalyzer = retry.Retry.class,description = "Manage Delivery Boy Page")
 	
 	public void verifyUserIsAbletoClickAndSaveDeliveryBoyDetails() throws IOException
 	{

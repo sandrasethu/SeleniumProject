@@ -49,7 +49,7 @@ public class ManageDeliveryBoyPage {
 		inputemail.sendKeys(email);
 		return this;
 	}
-	public ManageDeliveryBoyPage  enterContact(Double contact)
+	public ManageDeliveryBoyPage  enterContact(double contact)
 	{
 		inputcontact.sendKeys(String.valueOf(contact));
 		return this;
