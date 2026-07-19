@@ -5,6 +5,7 @@ import java.io.IOException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import pages.AdminPage;
 import pages.LoginPage;
 import utilities.ExcelUtility;
@@ -33,7 +34,7 @@ public class AdminTest extends Base {
 		adminuser.selectUser(selectuser);
 		adminuser.clickSave();
 		boolean alertpage=adminuser.isAlertDisplayed();
-		Assert.assertTrue(alertpage);
+		Assert.assertTrue(alertpage,Constant.ADMINUSERS);
 		
 	}
 

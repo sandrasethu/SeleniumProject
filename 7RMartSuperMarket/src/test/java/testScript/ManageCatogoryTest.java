@@ -4,6 +4,7 @@ import java.io.IOException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import pages.HomePage;
 import pages.LoginPage;
 import pages.ManageCatogoryPage;
@@ -33,7 +34,7 @@ public class ManageCatogoryTest extends Base {
 		// manage.uploadFile();
 		// manage.clickSave();
 		boolean alert = catogory.isAlertDisplayed();
-		Assert.assertTrue(alert);
+		Assert.assertTrue(alert,Constant.MANAGECATOGORY);
 	}
 
 }

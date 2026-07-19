@@ -6,6 +6,7 @@ import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import pages.HomePage;
 import pages.LoginPage;
 import pages.ManageLocationPage;
@@ -39,7 +40,7 @@ public class ManageLocationTest extends Base{
 		location.inputDeliveryCharge(String.valueOf((int)dcharge));
 		location.clickSaveButton();*/
 		boolean alert = location.isAlertDisplayed();
-		Assert.assertTrue(alert);
+		Assert.assertTrue(alert,Constant.MANAGELOCATION);
 		
 		
 	}

@@ -5,6 +5,7 @@ import java.io.IOException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import pages.HomePage;
 import pages.LoginPage;
 import pages.ManageDeliveryBoyPage;
@@ -40,7 +41,7 @@ public class ManageDeliveryBoyTest extends Base {
 	    deliveryboy.enterPassword(password);
 	    deliveryboy.clickSave();*/
 	    boolean alert = delivery.isAlertdisplayed();
-		Assert.assertTrue(alert);
+		Assert.assertTrue(alert,Constant.MANAGEDELIVERYBOY);
 	}
 
 }

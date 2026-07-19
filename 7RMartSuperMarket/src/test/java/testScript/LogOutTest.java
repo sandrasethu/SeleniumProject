@@ -3,6 +3,7 @@ package testScript;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import pages.HomePage;
 import pages.LoginPage;
 
@@ -26,7 +27,7 @@ public class LogOutTest extends Base {
 		logout.clickOnLogoutButton();
 		//logout.clickOnLogoutButton();
 		boolean alert = logout.isLoginPageDisplayed();
-		Assert.assertTrue(alert);
+		Assert.assertTrue(alert,Constant.LOGOUT);
 	}
 
 
